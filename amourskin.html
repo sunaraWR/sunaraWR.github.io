@@ -1,0 +1,37 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AmourSkin — Sunara Rajapakshe</title>
+<meta name="description" content="How should the weather affect skincare recommendations?. Final-year research · Computer vision.">
+<meta name="theme-color" content="#eaf8ff">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+<body class="case" id="top">
+<a class="skip" href="#study">Skip to case study</a>
+<header><nav class="wrap" aria-label="Main">
+<a class="brand" href="index.html" aria-label="Sunara Rajapakshe home"><img src="assets/mark.svg" width="36" height="36" alt="">Sunara<span>.</span></a>
+<div class="links"><a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></div>
+<a class="github" href="https://github.com/sunaraWR">GitHub <span>↗</span></a>
+</nav></header>
+
+<main id="study" class="amourskin">
+<div class="wrap">
+<div class="case-nav"><a href="index.html#work">← All projects</a><small>02 / 06</small></div>
+<section class="case-hero">
+<div><p class="label">Final-year research · Computer vision</p><h1>AmourSkin<span>.</span></h1><p class="case-title">How should the weather affect skincare recommendations?</p>
+<p class="tech">React, Python, Flask, OpenCV, MobileNetV2, Express, MySQL</p>
+<a class="primary" href="https://github.com/sunaraWR/AmourSkin">View on GitHub ↗</a></div>
+<figure><a class="shot" href="assets/amour.jpg" aria-label="Open full-size screenshot"><img src="assets/amour.jpg" alt="AmourSkin’s landing screen and entry point for a facial scan."></a><figcaption>AmourSkin’s landing screen and entry point for a facial scan.</figcaption></figure></section>
+<div class="case-body">
+<div><h2>The problem</h2><p>I explored how a skincare and makeup application could combine a facial image with local conditions. The prototype gives non-clinical product guidance and lets users compare their results over time.</p></div>
+<div><h2>My contribution</h2><p>I trained a MobileNetV2 skin-type classifier, combined its output with OpenCV analysis and integrated the results into a React dashboard. I tested the services individually and together, then conducted user acceptance testing.</p></div>
+<div><h2>Combining image analysis with changing conditions</h2><p>Flask returns the image scores. The browser passes them to an Express API, which considers weather, UV and air quality when ranking products. This keeps the image model separate from the changing environmental data.</p></div>
+<div><h2>Key features</h2><ul><li>Capture an image and review visual analysis layers.</li><li>Compare ranked products and ingredient flags.</li><li>Revisit prior scans through progress charts.</li></ul></div>
+</div><p class="case-note">The application supports product selection. It does not diagnose skin conditions.</p></div>
+<a class="next" href="tv-show.html"><div class="wrap"><small>Next project</small><h2>TV Show App →</h2></div></a>
+</main></body></html>

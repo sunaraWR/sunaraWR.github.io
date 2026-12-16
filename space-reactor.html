@@ -1,0 +1,41 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Space Reactor — Sunara Rajapakshe</title>
+<meta name="description" content="A Three.js puzzle game with ten timed challenges, four reactor systems and a leaderboard for each difficulty.">
+<meta name="theme-color" content="#eaf8ff">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+<body class="case" id="top">
+<a class="skip" href="#study">Skip to case study</a>
+<header><nav class="wrap" aria-label="Main">
+<a class="brand" href="index.html" aria-label="Sunara Rajapakshe home"><img src="assets/mark.svg" width="36" height="36" alt="">Sunara<span>.</span></a>
+<div class="links"><a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></div>
+<a class="github" href="https://github.com/sunaraWR">GitHub <span>↗</span></a>
+</nav></header>
+
+<main id="study" class="space-reactor">
+<div class="wrap">
+<div class="case-nav"><a href="index.html#work">&larr; All projects</a><small>07 / 07</small></div>
+<section class="case-hero">
+<div><p class="label">3D game development &middot; Full stack</p><h1>Space Reactor<span>.</span></h1><p class="case-title">Bring a space station back online in ten puzzles</p>
+<p class="tech">React, Three.js, Node.js, Express, MySQL</p>
+<a class="primary" href="https://github.com/sunaraWR/Space-Reactor">View on GitHub &nearr;</a></div>
+<figure><a class="shot" href="assets/space-reactor.jpg" aria-label="Open full-size welcome screen"><img src="assets/space-reactor.jpg" alt="Four planets feed energy into a glowing reactor beside the sign-in panel."></a><figcaption>The station at emergency power, before the first mission.</figcaption></figure></section>
+<div class="case-body">
+<div><h2>The challenge</h2><p>I wanted the reactor itself to be the puzzle. Players need to count parts against a moving background while the clock runs down. I kept the parts on a stable outer ring and gave each type a distinct shape and colour.</p></div>
+<div><h2>How a mission works</h2><p>Each correct answer restores 10% power. Players collect a code digit from each of four systems. Beginner asks for individual counts. Advanced adds totals and differences, with 30 seconds to answer. Three correct answers in a row earn extra time on the next puzzle.</p></div>
+<div><h2>Checking answers as players type</h2><p>With 20 sockets, an answer can be one or two digits. If the game checked the first keystroke immediately, a player typing 12 could lose a life after typing 1. I added a longer pause after 1 or 2 so players can finish typing without having to press Enter.</p></div>
+</div>
+<figure><a class="shot" href="assets/reactor-game.jpg" aria-label="Open full-size gameplay screenshot"><img loading="lazy" width="1440" height="806" src="assets/reactor-game.jpg" alt="Advanced puzzle showing three cyan cells and seven violet chips around the Power Core."></a><figcaption>Players can tap components to mark them as they count. Here the answer is three.</figcaption></figure>
+<div class="case-body">
+<div><h2>Saving a personal best</h2><p>I built the 3D scene with Three.js and the game controls with React. The Express API stores results in MySQL. Each leaderboard shows a player&rsquo;s fastest time alongside their most recent reactor code, even when those came from different runs. Selecting the code opens the full history for that mode.</p></div>
+</div>
+<p class="case-note">The repository includes a standalone demo that runs without an account or database. The README explains how to play it locally.</p></div>
+<a class="next" href="sanilvo.html"><div class="wrap"><small>Next project</small><h2>Sanilvo →</h2></div></a>
+</main></body></html>

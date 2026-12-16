@@ -212,3 +212,7 @@ footer h2 em{color:var(--aqua)}
 @media(max-width:850px){.hero .studio{margin-top:50px}}
 @media(max-width:480px){.switcher{gap:6px;width:94%}.switcher a{font-size:15px}.preview{border-width:2px}}
 @media(prefers-reduced-motion:reduce){.preview{transition:none}}
+
+.space-reactor .shot{background:#d8e6fa;padding:5%}
+.space-reactor .shot img{height:auto}
+.space-reactor .case-body+figure{margin:0 0 32px}
